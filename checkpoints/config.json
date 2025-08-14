@@ -1,0 +1,47 @@
+{
+    "model_config": {
+        "architecture": "ResNet50",
+        "modifications": {
+            "input_size": "32x32",
+            "first_conv": "modified for small input",
+            "dropout_rate": 0.4
+        }
+    },
+    "training_config": {
+        "optimizer": {
+            "type": "SGD",
+            "main_lr": 0.05,
+            "backbone_lr": 0.005,
+            "momentum": 0.9,
+            "nesterov": true,
+            "weight_decay": 5e-4
+        },
+        "training_params": {
+            "batch_size": 128,
+            "epochs": 60,
+            "lr_scheduler": "CosineAnnealingLR",
+            "min_lr": 1e-6
+        },
+        "regularization": {
+            "dropout_rate": 0.4,
+            "label_smoothing": 0.1
+        },
+        "data_augmentation": {
+            "cutout": true,
+            "mixup": {
+                "enabled": true,
+                "alpha": 0.2,
+                "probability": 0.8
+            },
+            "random_crop": true,
+            "random_horizontal_flip": true
+        }
+    },
+    "best_checkpoint": {
+        "epoch": 53,
+        "validation_accuracy": 74.32,
+        "test_accuracy": 81.15,
+        "path": "checkpoints/train_20250629_154714/checkpoint_epoch_53.pth",
+        "final_model_path": "checkpoints/best_checkpoint.pth"
+    }
+}

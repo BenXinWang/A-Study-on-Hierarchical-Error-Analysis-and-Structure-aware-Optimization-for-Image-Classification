@@ -1,0 +1,134 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Project specific
+# 保留重要的checkpoint文件，但忽略大部分训练文件
+checkpoints/*/
+!checkpoints/best_checkpoint.pth
+!checkpoints/superclass_head.pth
+!checkpoints/config.json
+
+# 忽略生成的特征和原型文件
+features/features.pt
+features/prototypes.pt
+
+# 忽略数据集文件
+scripts/data/cifar-100-python.tar.gz
+
+# 忽略大型数据文件
+data/cifar-100-python/
+data/cifar-100-python/*
+*.tar.gz
+
+# 忽略日志文件
+*.log
+logs/
+
+# 忽略临时文件
+temp/
+tmp/
+
+# 忽略结果文件（可选，根据需要调整）
+results/error_samples/
+results/predictions/
+results/visualizations/
+
+# 保留重要的结果文件
+!results/*.json
+!results/*.csv
+!results/*.txt
